@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-overpass: Overpass, san-serif;
+  --color-primary: #006aae;
+  --color-primary-2: #b9d7ff;
+  --color-primary-3: #5fa5fa;
+  --color-body: #eee;
+  --color-zinc-400: #a1a1aa;
+}
+
+/* Hide number input spinners for Chrome, Safari, Edge */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide number input spinners for Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent; /* Make track (background) invisible */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 100, 100, 0.4); /* Visible thumb */
+  -radius: 4px;
+}
+
+/* Firefox */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 100, 100, 0.4) transparent;
+}
+
+@layer components {
+  select.custom-select:hover {
+    background-color: #212121;
+    color: white; /* optional */
+  }
+}
+
+body {
+  @apply text-zinc-800 bg-body;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+}
+
+button:disabled {
+  @apply bg-zinc-300 shadow-none text-zinc-400 cursor-not-allowed;
+}
+
+/* Animation */
+
+@keyframes marquee {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(calc(-50% - 40px));
+  }
+}
+
+.animate-marquee {
+  animation: marquee 15s linear infinite;
+}
