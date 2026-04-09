@@ -1,6 +1,6 @@
 # QueueEase
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-blue)]([https://your-vercel-url.vercel.app](https://queue-ease-lyart.vercel.app/))
+[![Live Demo](https://img.shields.io/badge/Live-Demo-blue)](https://queue-ease-lyart.vercel.app)
 
 **QueueEase** is a web-based queue management system designed to streamline operations in service environments.  
 It simplifies ticket handling, improves organization, and provides real-time visibility for both customers and staff.
